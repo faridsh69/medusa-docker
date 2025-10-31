@@ -1,3 +1,6 @@
+yarn docker:up
+docker compose logs -f
+
 <p align="center">
   <a href="https://www.medusajs.com">
   <picture>
@@ -34,7 +37,7 @@
 
 ## Compatibility
 
-This starter is compatible with versions >= 2 of `@medusajs/medusa`. 
+This starter is compatible with versions >= 2 of `@medusajs/medusa`.
 
 ## Getting Started
 
