@@ -2260,6 +2260,11 @@
   resolved "https://registry.yarnpkg.com/@medusajs/icons/-/icons-2.11.1.tgz#e629f54c72e5707a739d204066b587319a4cbf22"
   integrity sha512-XCjCIYy2ZbGQx72pk3ETFT8rSrTt1m+tuGKwIk0mSoW5uhZvnB+wZES4+s4Hcw+GeE2anIgEGe9TLk2ftk9sYA==
 
+"@medusajs/icons@^2.11.0":
+  version "2.11.2"
+  resolved "https://registry.yarnpkg.com/@medusajs/icons/-/icons-2.11.2.tgz#826549895b10408d1b2d749977cdc068595255de"
+  integrity sha512-czNfFyxNrZa7uKrWh6WIAz04ZEG6baTVdxM9YZ9HI5saofjizJwbVa4Tswc7Zn0LZBZDLvFxRCLQKNw6vqzGhg==
+
 "@medusajs/index@2.11.1":
   version "2.11.1"
   resolved "https://registry.yarnpkg.com/@medusajs/index/-/index-2.11.1.tgz#bff1304918cf51a6e8c54aac33bc9a796958f8fc"
@@ -2274,6 +2279,14 @@
   version "2.11.1"
   resolved "https://registry.yarnpkg.com/@medusajs/js-sdk/-/js-sdk-2.11.1.tgz#564f7933de4d1598abb8cf68c320ee7348bf5a1c"
   integrity sha512-E02i72vVhbEUOwMvL5jDjo0BvaRXJqLzhbaZWhTlhS9uT4HpM5BE0ZPGIO/cPLk0q2aR9/AO4rZC9EemLKFbtw==
+  dependencies:
+    fetch-event-stream "^0.1.5"
+    qs "^6.12.1"
+
+"@medusajs/js-sdk@^2.11.0":
+  version "2.11.2"
+  resolved "https://registry.yarnpkg.com/@medusajs/js-sdk/-/js-sdk-2.11.2.tgz#cccded31698eb4f79aaa5c96d86eabe02dbf608b"
+  integrity sha512-UqmIV7w/nYTpRfMlaaDvNv8Flej75XDEtkXKlqJR5rUnQgUpk7Kto0wIxNuhZ3eBlRojHeNQ9G4nZiiuRt+8JQ==
   dependencies:
     fetch-event-stream "^0.1.5"
     qs "^6.12.1"
@@ -2502,6 +2515,13 @@
   version "2.11.1"
   resolved "https://registry.yarnpkg.com/@medusajs/types/-/types-2.11.1.tgz#0e32a5cc895783839f323969f13ba6990fd17453"
   integrity sha512-5gsqiDt5FjMXIN3Mg3d/dnuNi6v6aRCc7XP0ivma0meETmou0Yd58673HDsN2V9JTbv+TKDJl5hQC2j6riRiKA==
+  dependencies:
+    bignumber.js "^9.1.2"
+
+"@medusajs/types@^2.11.0":
+  version "2.11.2"
+  resolved "https://registry.yarnpkg.com/@medusajs/types/-/types-2.11.2.tgz#840a13b05953d216cb43b12c1be0d47d9b9683c8"
+  integrity sha512-c9wrW8Abyia263MFvZAsZOc+ew5YoJm61QzA6BAbiicbWAg+A4NeOsLWmAwiEbP46kly/B6Fzi/AMuBLNRtK4A==
   dependencies:
     bignumber.js "^9.1.2"
 
@@ -5132,6 +5152,11 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.32.0.tgz#4e8c697bbaa2e2d7212bd42086746c8275721166"
   integrity sha512-VDzNHtLLI5s7xd/VubyS10mq6TxvZBp+4NRWoW+Hi3tgV05RtVm4qK99+dClwTN1McA6PHwob6DEJ6PlXbY83A==
 
+"@rollup/rollup-linux-x64-gnu@4.39.0":
+  version "4.39.0"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.39.0.tgz#00825b3458094d5c27cb4ed66e88bfe9f1e65f90"
+  integrity sha512-t9jqYw27R6Lx0XKfEFe5vUeEJ5pF3SGIM6gTfONSMb7DuG6z6wfj2yjcoZxHg129veTqU7+wOhY6GX8wmf90dA==
+
 "@rollup/rollup-linux-x64-musl@4.32.0":
   version "4.32.0"
   resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.32.0.tgz#0d2f74bd9cfe0553f20f056760a95b293e849ab2"
@@ -5848,6 +5873,17 @@
   version "3.11.2"
   resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.11.2.tgz#00409e743ac4eea9afe5b7708594d5fcebb00212"
   integrity sha512-vTtpNt7mKCiZ1pwU9hfKPhpdVO2sVzFQsxoVBGtOSHxlrRRzYr8iQ2TlwbAcRYCcEiZ9ECAM8kBzH0v2+VzfKw==
+
+"@techlabi/medusa-marketplace-plugin@^0.45.0":
+  version "0.45.0"
+  resolved "https://registry.yarnpkg.com/@techlabi/medusa-marketplace-plugin/-/medusa-marketplace-plugin-0.45.0.tgz#e28275c7d8b904622ad116c64a660c95e09fc4ee"
+  integrity sha512-xeTatAr51lCUXAW9udz6RDbnpFIOR5J6YiLORL7fawMMJ7nGX64iZdnKXWY4cyorYDq9UGbWOQrHz0Kbtb1lAQ==
+  dependencies:
+    "@medusajs/icons" "^2.11.0"
+    "@medusajs/js-sdk" "^2.11.0"
+    "@medusajs/types" "^2.11.0"
+  optionalDependencies:
+    "@rollup/rollup-linux-x64-gnu" "4.39.0"
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.11"

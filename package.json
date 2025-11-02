@@ -13,6 +13,7 @@
     "medusa"
   ],
   "scripts": {
+    "postinstall": "node node_modules/@techlabi/medusa-marketplace-plugin/.medusa/server/src/patch-admin.js",
     "docker:up": "docker compose up --build",
     "docker:up:d": "docker compose up --build -d",
     "docker:down": "docker compose down",
@@ -29,7 +30,8 @@
     "@medusajs/admin-sdk": "2.11.1",
     "@medusajs/cli": "2.11.1",
     "@medusajs/framework": "2.11.1",
-    "@medusajs/medusa": "2.11.1"
+    "@medusajs/medusa": "2.11.1",
+    "@techlabi/medusa-marketplace-plugin": "^0.45.0"
   },
   "devDependencies": {
     "@medusajs/test-utils": "2.11.1",
