@@ -9,12 +9,34 @@ module.exports = defineConfig({
       storeCors: process.env.STORE_CORS!,
       adminCors: process.env.ADMIN_CORS!,
       authCors: process.env.AUTH_CORS!,
-      jwtSecret: process.env.JWT_SECRET || "supersecret",
-      cookieSecret: process.env.COOKIE_SECRET || "supersecret",
+      cookieSecret: process.env.COOKIE_SECRET,
+      jwtSecret: process.env.JWT_SECRET,
+      jwtOptions: {
+        algorithm: "HS256",
+      },
     },
     databaseDriverOptions: {
       ssl: false,
       sslmode: "disable",
     },
   },
+  modules: [
+    {
+      resolve: "@medusajs/medusa/payment",
+      options: {
+        providers: [
+          {
+            resolve: "@medusajs/medusa/payment-stripe",
+            id: "stripe",
+            options: {
+              apiKey: process.env.STRIPE_API_KEY,
+              // webhookSecret: process.env.STRIPE_WEBHOOK_SECRET, // for deployed/server mode
+              // capture: false,
+              // automatic_payment_methods: false,
+            },
+          },
+        ],
+      },
+    },
+  ],
 });

@@ -1,7 +1,7 @@
 {
-  "name": "medusa-starter-default",
+  "name": "vinovoss",
   "version": "0.0.1",
-  "description": "A starter for Medusa projects.",
+  "description": "Vinovoss market place",
   "author": "Medusa (https://medusajs.com)",
   "license": "MIT",
   "keywords": [
@@ -13,8 +13,10 @@
     "medusa"
   ],
   "scripts": {
-    "docker:up": "docker compose up --build -d",
+    "docker:up": "docker compose up --build",
+    "docker:up:d": "docker compose up --build -d",
     "docker:down": "docker compose down",
+    "docker:restart": "docker compose restart",
     "build": "medusa build",
     "seed": "medusa exec ./src/scripts/seed.ts",
     "start": "medusa start",
