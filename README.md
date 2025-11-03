@@ -1,3 +1,11 @@
+RUN:
+
+1 yarn docker:up
+
+2 curl -X POST http://localhost:9000/stores/super -d '{ "email":"admin@test.com", "password": "supersecret"}' -H 'Content-Type: application/json' -H 'Authorization: supersecret'
+
+3 create publish api key and use it pk_e59b536a9470a86098345460de6e0cbdb8f56e950d297e56f30d3aa7dd92b468
+
 ```
 yarn docker:up
 

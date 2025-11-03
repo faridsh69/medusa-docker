@@ -12,8 +12,6 @@ export const getUserStoreIdFromGraph = async (
 ): Promise<string | null> => {
   const query = container.resolve(ContainerRegistrationKeys.QUERY);
 
-  console.log("XXXXXXXXXXXXXXX user XXXXXXXXXXXXXXXXXXXXX", user);
-
   const { data: users } = await query.graph({
     entity: "user",
     fields: ["id", "email"],
@@ -21,8 +19,6 @@ export const getUserStoreIdFromGraph = async (
       id: [user.id],
     },
   });
-
-  console.log("XXXXXXXXXXXXXXX users XXXXXXXXXXXXXXXXXXXXX", users);
 
   return null;
 
