@@ -31,7 +31,7 @@
     "@medusajs/cli": "2.11.1",
     "@medusajs/framework": "2.11.1",
     "@medusajs/medusa": "2.11.1",
-    "@techlabi/medusa-marketplace-plugin": "^0.45.0"
+    "@techlabi/medusa-marketplace-plugin": "^0.49.0"
   },
   "devDependencies": {
     "@medusajs/test-utils": "2.11.1",
